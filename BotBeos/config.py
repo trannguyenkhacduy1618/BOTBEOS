@@ -1,6 +1,6 @@
 BOT_NAME = "BotBeos"
-SAVE_PATH = r"C:\Users\trann\Downloads"
-SHEET_URL = "https://docs.google.com/spreadsheets/d/1did9sDSxBE9PAgstMuvXLhc6RKmQXR2OVugCCTBOHNM/edit"
+SAVE_PATH = 
+SHEET_URL = 
 COLUMN_MAP = {
     1: "E",
     2: "G",
